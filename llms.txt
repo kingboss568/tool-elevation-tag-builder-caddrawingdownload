@@ -1,0 +1,45 @@
+Elevation Tag Builder
+
+Elevation Tag Builder is a practical cad studio workspace for drafting lead teams who need a working tool, reference pages, exportable notes, and SEO-ready guidance in one static site.
+
+Key sections:
+- https://elevation-tags.caddrawingdownload.com/
+- https://elevation-tags.caddrawingdownload.com/tool/
+- https://elevation-tags.caddrawingdownload.com/workspace/
+- https://elevation-tags.caddrawingdownload.com/reports/
+- https://elevation-tags.caddrawingdownload.com/guides/
+- https://elevation-tags.caddrawingdownload.com/library/
+- https://elevation-tags.caddrawingdownload.com/templates/
+- https://elevation-tags.caddrawingdownload.com/compare/
+- https://elevation-tags.caddrawingdownload.com/checklists/
+- https://elevation-tags.caddrawingdownload.com/integrations/
+- https://elevation-tags.caddrawingdownload.com/settings/
+- https://elevation-tags.caddrawingdownload.com/plans/
+- https://elevation-tags.caddrawingdownload.com/faq/
+- https://elevation-tags.caddrawingdownload.com/privacy/
+- https://elevation-tags.caddrawingdownload.com/about/
+- https://elevation-tags.caddrawingdownload.com/guides/preflight-a-dwg-package-1/
+- https://elevation-tags.caddrawingdownload.com/guides/standardize-a-drawing-set-2/
+- https://elevation-tags.caddrawingdownload.com/guides/prepare-a-client-handoff-3/
+- https://elevation-tags.caddrawingdownload.com/guides/audit-a-template-4/
+- https://elevation-tags.caddrawingdownload.com/guides/compare-block-options-5/
+- https://elevation-tags.caddrawingdownload.com/guides/document-drawing-assumptions-6/
+- https://elevation-tags.caddrawingdownload.com/guides/preflight-a-dwg-package-7/
+- https://elevation-tags.caddrawingdownload.com/guides/standardize-a-drawing-set-8/
+- https://elevation-tags.caddrawingdownload.com/guides/prepare-a-client-handoff-9/
+- https://elevation-tags.caddrawingdownload.com/guides/audit-a-template-10/
+- https://elevation-tags.caddrawingdownload.com/guides/compare-block-options-11/
+- https://elevation-tags.caddrawingdownload.com/guides/document-drawing-assumptions-12/
+- https://elevation-tags.caddrawingdownload.com/guides/preflight-a-dwg-package-13/
+- https://elevation-tags.caddrawingdownload.com/guides/standardize-a-drawing-set-14/
+- https://elevation-tags.caddrawingdownload.com/guides/prepare-a-client-handoff-15/
+- https://elevation-tags.caddrawingdownload.com/guides/audit-a-template-16/
+- https://elevation-tags.caddrawingdownload.com/guides/compare-block-options-17/
+- https://elevation-tags.caddrawingdownload.com/guides/document-drawing-assumptions-18/
+- https://elevation-tags.caddrawingdownload.com/guides/preflight-a-dwg-package-19/
+- https://elevation-tags.caddrawingdownload.com/guides/standardize-a-drawing-set-20/
+- https://elevation-tags.caddrawingdownload.com/guides/prepare-a-client-handoff-21/
+- https://elevation-tags.caddrawingdownload.com/guides/audit-a-template-22/
+- https://elevation-tags.caddrawingdownload.com/guides/compare-block-options-23/
+- https://elevation-tags.caddrawingdownload.com/guides/document-drawing-assumptions-24/
+- https://elevation-tags.caddrawingdownload.com/guides/preflight-a-dwg-package-25/
